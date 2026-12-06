@@ -14,6 +14,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Panorama IDs are extracted from URLs that have no embedded Street View thumbnail, including official ones
 - Panoramas smaller than 13312 pixels wide no longer download blank or wrongly cropped: the zoom level is worked out from the image size and capped at what the panorama has, on every download path including `--historical-download`
 
+### Removed
+- Support for Python 3.8 and 3.9, both past end of life; streetview-dl now requires Python 3.10 or later
+
 ## [0.7.0] - 2026-04-02
 
 ### Added

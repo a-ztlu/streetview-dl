@@ -487,7 +487,7 @@ Uses Google's official [Map Tiles API](https://developers.google.com/maps/docume
 
 ## Requirements
 
-- Python 3.8+
+- Python 3.10+
 - Google Maps API key **with Map Tiles API enabled**
 
 ## License

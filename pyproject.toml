@@ -60,6 +60,9 @@ Changelog = "https://github.com/yourusername/streetview-dl/blob/main/CHANGELOG.m
 [project.scripts]
 streetview-dl = "streetview_dl.cli:cli_dispatcher"
 
+[project.gui-scripts]
+streetview-dl-gui = "streetview_dl.gui:run"
+
 [tool.setuptools.packages.find]
 where = ["."]
 include = ["streetview_dl*"]
